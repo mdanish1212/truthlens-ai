@@ -193,7 +193,7 @@ vercel --prod
 
 ## Live Demo
 
-Visit the live deployment at [truthlensai-pcgobfvo.manus.space](https://truthlensai-pcgobfvo.manus.space)
+Visit the live deployment at [truthlensai-pcgobfvo.manus.space](truthlens-ai-production-0243.up.railway.app)
 
 ---
 
